@@ -1,43 +1,32 @@
 # SQL Portfolio
 
-A practical SQL portfolio for internship applications built with SQLite. It demonstrates relational data modeling, data-quality constraints, analytical SQL, and clear documentation.
+This repository is prepared for your SQL project submission.
 
-## Portfolio project
+## Upload instructions
 
-### [Retail Sales Analysis](projects/01-retail-sales/README.md)
+Upload or paste the following materials:
 
-An end-to-end SQLite analysis of customers, products, orders, and sales performance.
+1. A short project description and the business question
+2. The database type and SQL dialect
+3. A schema or ERD
+4. SQL files or queries
+5. Sample data or an import script
+6. Expected results, screenshots, or exports
+7. Setup and run instructions
 
-**Skills demonstrated**
-- Relational schema design and foreign keys
-- Joins, CTEs, subqueries, and aggregate functions
-- Window functions and rankings
-- Monthly trend and repeat-customer analysis
-- Data validation and reproducible setup
+You can upload files directly to the repository or provide an archive plus instructions. After upload, I can organize, document, test, and format the portfolio project.
 
-## Quick start
-
-Requires Python 3.10+.
-
-```bash
-python run_portfolio.py
-python -m unittest discover -s tests -v
-```
-
-The scripts create `portfolio.db`, a fresh SQLite database containing the example data.
-
-## Repository structure
+## Suggested submission structure
 
 ```text
-SQL-Portfolio/
-├── projects/
-│   └── 01-retail-sales/
-│       ├── README.md
-│       ├── schema.sql
-│       ├── seed.sql
-│       └── analysis.sql
-├── tests/
-│   └── test_portfolio.py
-├── run_portfolio.py
-└── README.md
+submissions/
+└── my-project/
+    ├── README.md
+    ├── schema.sql
+    ├── data.sql
+    ├── analysis.sql
+    ├── results/
+    └── images/
 ```
+
+No example SQL project is included yet.
